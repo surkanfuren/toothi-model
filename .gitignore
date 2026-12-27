@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# scans and X-rays stay out of git
+/data/
+/prepared/
+# trained models too, except the current one
+/runs/*
+!/runs/real/
+*.pt
+!/runs/real/best.pt
+!/runs/real/outline.pt
